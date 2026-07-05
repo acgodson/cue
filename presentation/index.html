@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cue — AI Wedding Companion</title>
+    <meta name="description" content="Cue turns planning conversations, invoices, and contributions into traceable commitments, then settles payments on-chain through multi-chain stablecoin rails." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="topbar" aria-label="Presentation controls">
+      <a href="#intro" class="brand-lockup" aria-label="Cue presentation home">
+        <img src="assets/cue-logo.png" alt="Cue" />
+      </a>
+      <nav class="slide-nav" aria-label="Slides">
+        <a href="#intro">Intro</a>
+        <a href="#problem">Problem</a>
+        <a href="#cue">Cue</a>
+        <a href="#settlement">Web3</a>
+        <a href="#close">Close</a>
+      </nav>
+      <button class="fullscreen-btn" type="button" data-fullscreen>Fullscreen</button>
+    </header>
+
+    <aside class="progress-dots" aria-label="Slide progress"></aside>
+
+    <main id="deck" class="deck">
+      <section id="intro" class="slide hero" data-title="Intro">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">AI wedding companion</p>
+          <h1>Love, <span>not logistics.</span></h1>
+          <p class="lead">
+            Cue keeps every promise, payment, and wedding plan in perfect sync.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#cue">See Cue work</a>
+            <a class="secondary-action" href="#settlement">View Web3 layer</a>
+          </div>
+        </div>
+
+        <div class="orbit-stage reveal delay-1" aria-label="Cue coordination diagram">
+          <div class="orbit-ring ring-one"></div>
+          <div class="orbit-ring ring-two"></div>
+          <div class="cue-core"><img src="assets/cue-logo.png" alt="Cue" /></div>
+          <article class="floating-card card-basket">
+            <span class="icon-pill sage"><span class="glyph" style="--icon: url('assets/icons/basket.svg')"></span></span>
+            <div><strong>Basket</strong><small>Updated</small></div>
+          </article>
+          <article class="floating-card card-agent">
+            <span class="icon-pill olive"><span class="glyph" style="--icon: url('assets/icons/agent-cue.svg')"></span></span>
+            <div><strong>Agent Cue</strong><small>Monitoring everything</small></div>
+          </article>
+          <article class="floating-card card-payment">
+            <span class="icon-pill blush"><span class="glyph" style="--icon: url('assets/icons/payment.svg')"></span></span>
+            <div><strong>Payment</strong><small>Due Friday</small></div>
+          </article>
+          <article class="floating-card card-commitment">
+            <span class="icon-pill gold"><span class="glyph" style="--icon: url('assets/icons/verified-commitment.svg')"></span></span>
+            <div><strong>Commitment</strong><small>Confirmed</small></div>
+          </article>
+          <article class="floating-card card-timeline">
+            <span class="icon-pill sage"><span class="glyph" style="--icon: url('assets/icons/timeline.svg')"></span></span>
+            <div><strong>Timeline</strong><small>On track</small></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="problem" class="slide story" data-title="Problem">
+        <div class="story-panel reveal">
+          <p class="eyebrow">The emotional wedge</p>
+          <h2>Engagement should feel like becoming a family.</h2>
+          <p>
+            But somewhere between vendor updates, deposits, screenshots, and family contributions, the season starts feeling like managing thirty different businesses.
+          </p>
+        </div>
+        <div class="story-lines reveal delay-1">
+          <p>“Has the venue been paid?”</p>
+          <p>“Did the photographer confirm?”</p>
+          <p>“Did they receive the deposit?”</p>
+          <p class="turn">Suddenly, we are not talking about the wedding anymore.</p>
+          <p class="punch">We are talking about invoices.</p>
+        </div>
+      </section>
+
+      <section id="market" class="slide market" data-title="Market">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Why now</p>
+          <h2>Weddings run on promises, but the proof is scattered.</h2>
+        </div>
+        <div class="pain-grid reveal delay-1">
+          <article>
+            <span class="mini-icon"><span class="glyph" style="--icon: url('assets/icons/email.svg')"></span></span>
+            <h3>Vendor conversations</h3>
+            <p>Quotes, changes, terms, and confirmations live across chats, inboxes, PDFs, and calls.</p>
+          </article>
+          <article>
+            <span class="mini-icon"><span class="glyph" style="--icon: url('assets/icons/family.svg')"></span></span>
+            <h3>Family contributions</h3>
+            <p>Parents, siblings, and diaspora relatives help fund the day, but visibility is limited.</p>
+          </article>
+          <article>
+            <span class="mini-icon"><span class="glyph" style="--icon: url('assets/icons/invoice.svg')"></span></span>
+            <h3>Payment pressure</h3>
+            <p>Deposits decide whether vendors are locked in, but payment status is often unclear.</p>
+          </article>
+          <article>
+            <span class="mini-icon"><span class="glyph" style="--icon: url('assets/icons/protected.svg')"></span></span>
+            <h3>Trust gaps</h3>
+            <p>Couples need proof of what was promised, what was paid, and what still needs attention.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="cue" class="slide cue-flow" data-title="Cue">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Meet Cue</p>
+          <h2>From scattered planning to one trusted wedding workflow.</h2>
+          <p>
+            Cue turns planning conversations, invoices, and contributions into traceable commitments, then settles payments on-chain.
+          </p>
+        </div>
+        <div class="flow reveal delay-1" aria-label="Cue workflow">
+          <div class="flow-step">
+            <span class="icon-pill sage"><span class="glyph" style="--icon: url('assets/icons/email.svg')"></span></span>
+            <h3>1. Vendors submit</h3>
+            <p>Email, quote, invoice, or document.</p>
+          </div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step focus">
+            <span class="icon-pill olive"><span class="glyph" style="--icon: url('assets/icons/agent-cue.svg')"></span></span>
+            <h3>2. Agent Cue structures</h3>
+            <p>Amounts, deadlines, terms, milestones.</p>
+          </div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step">
+            <span class="icon-pill gold"><span class="glyph" style="--icon: url('assets/icons/commitment.svg')"></span></span>
+            <h3>3. Couple approves</h3>
+            <p>Clear commitments enter the Basket.</p>
+          </div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-step">
+            <span class="icon-pill sage"><span class="glyph" style="--icon: url('assets/icons/payment.svg')"></span></span>
+            <h3>4. Payments settle</h3>
+            <p>Stablecoin settlement, visible to all.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="product" class="slide product" data-title="Product">
+        <div class="product-mock reveal">
+          <div class="mock-header">
+            <img src="assets/cue-logo.png" alt="Cue" />
+            <span>Wedding Overview</span>
+          </div>
+          <div class="mock-grid">
+            <article class="basket-card">
+              <span class="icon-pill sage"><span class="glyph" style="--icon: url('assets/icons/basket.svg')"></span></span>
+              <p class="eyebrow">Basket</p>
+              <h3>₦4,850,000</h3>
+              <p>Total committed</p>
+              <div class="meter"><span style="width: 72%"></span></div>
+            </article>
+            <article class="commitment-list">
+              <p class="eyebrow">Next commitments</p>
+              <div><span>Venue balance</span><strong>Due in 5 days</strong></div>
+              <div><span>Photographer deposit</span><strong>Confirmed</strong></div>
+              <div><span>Decor terms</span><strong>Needs review</strong></div>
+            </article>
+            <article class="agent-card">
+              <p class="eyebrow">Agent Cue</p>
+              <p>I found a new vendor quote with a 40% deposit and a final balance due two weeks before the wedding.</p>
+              <button>Review commitment</button>
+            </article>
+          </div>
+        </div>
+        <div class="product-copy reveal delay-1">
+          <p class="eyebrow">Product language</p>
+          <h2>Every wedding begins with a Basket.</h2>
+          <p>
+            The Basket holds vendor commitments, family contributions, payment milestones, documents, and approvals — so everyone sees the same wedding.
+          </p>
+          <div class="quiet-list">
+            <span>No screenshots</span>
+            <span>No guessing</span>
+            <span>No chasing</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="settlement" class="slide web3" data-title="Web3">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Web3 global payments</p>
+          <h2>On-chain settlement, without making families think about chains.</h2>
+          <p>
+            Cue uses stablecoin rails to coordinate payments across couples, relatives, planners, and vendors — especially when the wedding is cross-border.
+          </p>
+        </div>
+        <div class="web3-grid reveal delay-1">
+          <article>
+            <span class="mini-icon"><span class="glyph" style="--icon: url('assets/icons/global-payments.svg')"></span></span>
+            <h3>Multi-chain stablecoins</h3>
+            <p>Contributions and vendor payments can settle on-chain through stablecoin rails.</p>
+          </article>
+          <article>
+            <span class="mini-icon"><span class="glyph" style="--icon: url('assets/icons/protected.svg')"></span></span>
+            <h3>Universal Accounts SDK</h3>
+            <p>Email and passkey onboarding lowers wallet friction for non-crypto users.</p>
+          </article>
+          <article>
+            <span class="mini-icon"><span class="glyph" style="--icon: url('assets/icons/verified-commitment.svg')"></span></span>
+            <h3>Traceable commitments</h3>
+            <p>Payment milestones are linked to approved vendor terms and visible status.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="architecture" class="slide architecture" data-title="Architecture">
+        <div class="section-heading reveal">
+          <p class="eyebrow">How it fits together</p>
+          <h2>A calm experience on top of a verifiable workflow.</h2>
+        </div>
+        <div class="architecture-map reveal delay-1">
+          <div class="arch-column">
+            <h3>Inputs</h3>
+            <p>Vendor email</p><p>Invoices</p><p>Contributions</p><p>Terms</p>
+          </div>
+          <div class="arch-line"></div>
+          <div class="arch-column highlight">
+            <h3>Agent Cue</h3>
+            <p>Extracts</p><p>Summarizes</p><p>Flags risk</p><p>Creates commitments</p>
+          </div>
+          <div class="arch-line"></div>
+          <div class="arch-column">
+            <h3>Basket</h3>
+            <p>Commitments</p><p>Milestones</p><p>Approvals</p><p>Visibility</p>
+          </div>
+          <div class="arch-line"></div>
+          <div class="arch-column">
+            <h3>Settlement</h3>
+            <p>Stablecoins</p><p>On-chain record</p><p>Vendor payout</p><p>Status updates</p>
+          </div>
+        </div>
+        <div class="tech-strip reveal delay-2">
+          <span>Google/email channels</span>
+          <span>Telegram updates</span>
+          <span>Email/passkey sign-up</span>
+          <span>GitHub architecture docs</span>
+        </div>
+      </section>
+
+      <section id="close" class="slide close" data-title="Close">
+        <div class="close-card reveal">
+          <img src="assets/cue-logo.png" alt="Cue" />
+          <p class="eyebrow">Built for love. Engineered for everything else.</p>
+          <h2>Give couples back their engagement.</h2>
+          <p>
+            If you have a wedding coming up, or know someone who does, join the Cue waitlist and share it with them.
+          </p>
+          <div class="close-actions">
+            <a class="primary-action" href="#intro">Restart</a>
+            <a class="secondary-action" href="../" aria-label="Return to project root">Project repo</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const slides = [...document.querySelectorAll('.slide')];
+      const dots = document.querySelector('.progress-dots');
+      slides.forEach((slide, index) => {
+        const a = document.createElement('a');
+        a.href = `#${slide.id}`;
+        a.ariaLabel = slide.dataset.title || `Slide ${index + 1}`;
+        dots.appendChild(a);
+      });
+      const dotLinks = [...dots.querySelectorAll('a')];
+
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const index = slides.indexOf(entry.target);
+            dotLinks.forEach((dot, i) => dot.classList.toggle('active', i === index));
+            entry.target.classList.add('is-visible');
+          }
+        });
+      }, { threshold: 0.55 });
+      slides.forEach((slide) => io.observe(slide));
+
+      function currentIndex() {
+        const y = window.scrollY;
+        return slides.reduce((best, slide, i) => {
+          const dist = Math.abs(slide.offsetTop - y);
+          return dist < best.dist ? { i, dist } : best;
+        }, { i: 0, dist: Infinity }).i;
+      }
+      function go(delta) {
+        const next = Math.max(0, Math.min(slides.length - 1, currentIndex() + delta));
+        slides[next].scrollIntoView({ behavior: 'smooth' });
+      }
+      window.addEventListener('keydown', (event) => {
+        if (['ArrowRight', 'PageDown', ' '].includes(event.key)) { event.preventDefault(); go(1); }
+        if (['ArrowLeft', 'PageUp'].includes(event.key)) { event.preventDefault(); go(-1); }
+        if (event.key.toLowerCase() === 'f') {
+          event.preventDefault();
+          if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+          else document.exitFullscreen?.();
+        }
+      });
+      document.querySelector('[data-fullscreen]').addEventListener('click', () => {
+        if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+        else document.exitFullscreen?.();
+      });
+    </script>
+  </body>
+</html>
